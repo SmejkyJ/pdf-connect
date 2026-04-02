@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+
+# Temporary bundle entry
+_bundle_entry.js
